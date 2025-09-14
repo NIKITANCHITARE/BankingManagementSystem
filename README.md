@@ -7,7 +7,7 @@ A Java-based Bank Management System project built using JDBC and MySQL.
 - Deposit & withdrawal
 - Balance inquiry
 - Fund transfer
-- Transaction history
+
 
 ## Technologies Used
 - Java
